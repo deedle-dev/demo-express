@@ -1,0 +1,9 @@
+{
+  "name": "demo-express-mailer",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "express": "4.21.2",
+    "nodemailer": "6.9.16"
+  }
+}
